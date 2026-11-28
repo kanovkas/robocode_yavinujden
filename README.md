@@ -1,0 +1,6 @@
+* anusa adusa crabadusa - ultimate hyinya
+
+![Banner](https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExbTI1b3NqaXRmdmR3NnFvanV0aHVyYnY4OHRtdmNuMGNtbTUzMzRnZyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/6LygV2CaXxxaDDCopf/giphy.gif)
+
+
+> **"COde. create. minecraft."** - our motto
