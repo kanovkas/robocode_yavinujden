@@ -4,3 +4,18 @@
 
 
 > **"COde. create. minecraft."** - our motto
+
+---
+
+## grisha shaval govno
+
+** MegaCoolApp** is an exkfsdjerojepojpeorjpoerj lorem ipsum. it can:
+
+
+* bim
+* bim
+* bam
+* bam
+
+
+---
