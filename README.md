@@ -7,7 +7,7 @@
 
 ---
 
-## grisha shaval govno
+## minecrafr
 
 ** MegaCoolApp** is an exkfsdjerojepojpeorjpoerj lorem ipsum. it can:
 
@@ -19,3 +19,11 @@
 
 
 ---
+
+## INSTALATION (NOT RECOMMENDET
+
+```bash
+
+dont do this pls? 
+
+```
