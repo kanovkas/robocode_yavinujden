@@ -35,3 +35,14 @@ dont do this pls?
 robocode_yavinujden
     └── README.md
 ```
+
+
+## KEy FEAFFOI 
+
+|k|f|d|
+-------
+//\\//
+
+## TO-DO listttttek
+
+* [] create nothing
