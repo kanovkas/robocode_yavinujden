@@ -51,3 +51,20 @@ robocode_yavinujden
 ## fun grisha
 
 > WWW streamer minecraft kaka
+
+
+## authors
+* **MR BEAST** - linux programer
+
+---
+
+
+
+## я незнаю что такое  лицензия
+## есть лицензия на продажу помидоров
+
+--- 
+
+## badges
+
+*я маладца
